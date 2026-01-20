@@ -7,9 +7,11 @@
 }
 
 html {
-    background: var(--mgbg);
     min-height: 100%;
     position: relative;
+    background: 
+        linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)),  /* 半透明黑色遮罩 */
+        url("image/boba_1.jpg") center/cover no-repeat; 
 }
 
 .cherry-bomb-one-regular {
