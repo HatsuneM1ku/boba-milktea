@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    body {
+      background-color: #000;
+    }
+
+    .box {
+      position: relative;
+      margin: 100px auto;
+      height: 300px;
+      width: 400px;
+      border: 1px solid #5b5b5b;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    @keyframes move {
+      0% {
+        transform: translateX(100%)
+      }
+
+      50%,
+      100% {
+        transform: translateX(-100%)
+      }
+    }
+
+    @keyframes move2 {
+      0% {
+        transform: translateX(-100%)
+      }
+
+      50%,
+      100% {
+        transform: translateX(100%)
+      }
+    }
+
+    .box::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 450px;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, #03e9f4);
+      animation: move2 2s linear infinite
+    }
+    
+    .box::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 450px;
+      height: 2px;
+      background: linear-gradient(90deg, #03e9f4, transparent);
+      animation: move 2s linear infinite;
+      animation-delay: 1s;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="box">
+  </div>
+</body>
+
+</html>
